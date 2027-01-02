@@ -1,1 +1,0 @@
-import{i as e,n as t}from"./api-client-gSj54lzG.js";function n(){return t(`/server/group/fetch`)}function r(t){return e(`/server/group/save`,t)}function i(t){return e(`/server/group/drop`,{id:t})}export{n,r,i as t};
